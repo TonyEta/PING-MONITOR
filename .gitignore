@@ -1,0 +1,39 @@
+@'
+# Віртуальне оточення Python
+venv/
+.venv/
+env/
+ENV/
+
+# Секрети та конфігурація
+.env
+.env.local
+.env.*.local
+secret.env
+*.env
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Байт-код Python
+*.pyc
+*.pyo
+*.pyd
+
+# Логи та тимчасові файли
+*.log
+*.tmp
+*.temp
+
+# IDE (опціонально)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+Desktop.ini
+'$'\r\n' > .gitignore
