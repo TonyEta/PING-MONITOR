@@ -26,11 +26,13 @@ def ping():
 
 while True:
     if not ping():
+        current = time.strftime("%Y-%m-%d %H:%M:%S")
+
         msg = EmailMessage()
         msg["Subject"] = f"❌ {IP} недоступний"
         msg["From"] = EMAIL
         msg["To"] = TO
-        msg.set_content(f"{IP} не відповідає")
+        msg.set_content(f"{IP} не відповідає {current}")
 
         server = smtplib.SMTP("smtp.gmail.com", 587)
         server.starttls()
@@ -41,5 +43,5 @@ while True:
         print("Email надіслано")
         time.sleep(300)
     else:
-        print("OK")
+        print("OK", time.strftime("%Y-%m-%d %H:%M:%S"))
         time.sleep(30)
