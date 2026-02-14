@@ -1,5 +1,6 @@
+
 1. Створити venv:
-```powershell
+powershell
 python -m venv venv
 .\venv\Scripts\activate
 
